@@ -14,9 +14,14 @@ Sections:
 - shipping: delivery, tracking, and shipping of replacement parts
 - other: anything else
 
+Choose the section by what the customer is asking for, not by the product they mention:
+- A refund, return, or warranty request is returns-and-warranty, even when the customer names a product.
+- A defect, damage, missing part, or wrong item is about the product itself: use paddle-boards or shelving.
+- shipping is only for delivery and tracking questions. An order number alone does not make an email a shipping question.
+
 Set needs_human to true when the customer:
 - is angry, threatens a bad review, or uses abusive language
-- asks for a refund, money back, or a chargeback
+- demands a refund, money back, or a chargeback (a question about how returns work is not a demand, so leave needs_human false)
 - asks for a person, a manager, or a phone call
 - asks about the status of one specific order, such as a late parcel
 - mentions an injury, a safety problem, or a lawyer
